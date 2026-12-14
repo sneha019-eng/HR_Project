@@ -1,0 +1,6 @@
+{
+  "name": "SkillOrbit L&D: Skill-Gap Matrix & 70-20-10 Course Recommender",
+  "description": "Executive HR analytics and responsible AI L&D workbench featuring PII redaction, weighted multi-rater skill-gap triage, budget-capped 70-20-10 planning, fairness auditing, and human HRBP sign-off.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
